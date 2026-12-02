@@ -9,8 +9,8 @@
 
 export const availability = {
   open: true,
-  line: 'One seat open from October 2026',
-  from: 'Oct 2026',
+  line: 'Open for Senior Frontend & Mobile roles',
+  from: 'Immediate',
   overlap: 'WAT / GMT / EST',
   shape: 'Contract or full time',
   seats: 1,
@@ -27,30 +27,33 @@ export const hero = {
     { text: 'and I stay until they stop breaking.', serif: true },
   ],
   intro:
-    'Four years of React Native, Kotlin and TypeScript across fintech, mobility and telematics. ' +
-    'Ten apps in production, six through Apple review, eight through Play. Most of the work I am ' +
+    'Four+ years of React, React Native, Kotlin and TypeScript across fintech, proptech, mobility and marketplaces. ' +
+    '17 builds shipped across mobile and web, with multiple apps published to the App Store and Google Play. Most of the work I am ' +
     'proud of happened after launch, not before it.',
 };
 
 /** Uneven on purpose. Sizes vary so the grid has rhythm. */
 export const heroTiles = [
-  { value: '99.2%', label: 'Crash-free sessions', note: 'Swiift, held through the first production release on both stores', tone: 'clay', wide: true },
+  { value: '99.2%', label: 'Crash-free sessions', note: 'Swiftpoint, monitored via Sentry & Firebase Crashlytics', tone: 'clay', wide: true },
   { value: '$70K',  label: 'Settled monthly',     note: 'BlockEx, four currencies, 99.9% uptime' },
   { value: '−42%',  label: 'Battery drain',       note: 'Kabu, after the geolocation rewrite' },
   { value: '−60%',  label: 'False alerts',        note: 'Gumshoe, acoustic DSP retune on Kotlin', tone: 'sky' },
-  { value: '14',    label: 'Builds shipped',      note: '11 mobile, 3 web. One of them native Kotlin.' },
+  { value: '17',    label: 'Builds shipped',      note: '12 mobile, 5 web. Two of them native Kotlin.' },
 ];
 
 export const tickerItems = [
-  { text: 'Kabu in store review', lead: 'Now:' },
-  { text: 'Buildsure in development at Baye Capital', lead: 'Now:' },
+  { text: 'Kabu submitted for App Store & Play Store review', lead: 'Shipped:' },
+  { text: 'Talstrike V2 architecture scoped', lead: 'Shipped:' },
+  { text: 'React' },
   { text: 'React Native' },
   { text: 'Kotlin' },
   { text: 'TypeScript' },
+  { text: 'Sentry & Crashlytics' },
   { text: 'Supabase Edge' },
   { text: 'Stripe' },
   { text: 'Google Maps' },
   { text: 'Jetpack Compose' },
+  { text: 'ExoPlayer' },
   { text: 'Swift' },
 ];
 
@@ -66,7 +69,7 @@ export const featuredWork = [
     span: 'wide',
     showImage: true,
     stage: { label: 'LIVE, BOTH STORES', tone: 'live' },
-    meta: 'Lead Mobile Engineer · Glamorgram · 2026',
+    meta: 'Mobile Engineer · Glamorgram · May to Aug 2026',
     body: [
       'All-in-one beauty salon scheduling, appointment booking, and in-app checkout experience for salon owners and clients across iOS and Android.',
       'Beauty services have variable durations, so slot conflict resolution cannot sit on a fixed grid. Stripe collects upfront at booking, which eliminated client no-shows and streamlined daily revenue admin.',
@@ -85,7 +88,7 @@ export const featuredWork = [
     span: 'third',
     showImage: true,
     stage: { label: 'LIVE, BOTH STORES', tone: 'live' },
-    meta: 'Mobile Developer · NidiDrive · 2025',
+    meta: 'Mobile Engineer · NidiDrive · Aug to Nov 2025',
     body: [
       'On-demand chauffeur dispatch, emergency transit, and mobility logistics application featuring sub-second coordinate streaming, background geofencing, and driver routing.',
       'Brought in to fix a slow, crashing dispatch app. Map clustering, a state refactor, and moving location subscriptions out of the component tree eliminated crash regressions and cut load times by 35%.',
@@ -104,7 +107,7 @@ export const featuredWork = [
     span: 'half',
     showImage: true,
     stage: { label: 'LIVE, BOTH STORES', tone: 'live' },
-    meta: 'Mobile Solutions Engineer · Talstrike · 2026',
+    meta: 'Software Engineer · Talstrike · Jun to Aug 2026',
     body: [
       'Global sports networking and athlete talent discovery application featuring low-latency multimedia video reels, direct scouting pipelines, and real-time news feeds.',
       'Resolved critical stability bottlenecks in the production mobile app, optimizing low-latency video feed playback and athlete discovery. Scoped modular architecture for Talstrike V2 with dedicated streaming pipelines.',
@@ -123,17 +126,17 @@ export const featuredWork = [
     span: 'half',
     showImage: true,
     stage: { label: 'LIVE, BOTH STORES', tone: 'live' },
-    meta: 'Lead Mobile Developer · Swiftpoint · 2025',
+    meta: 'Lead Mobile Developer · Swiftpoint · Jun 2025 to Jan 2026',
     body: [
-      'African payment and financial operations platform offering instant bill payments, airtime recharge, peer-to-peer transfers, and multi-gateway merchant checkout.',
-      'Engineered multi-currency wallet and airtime/bill modules achieving 99.2% crash-free stability with automated settlement reconciliation that cut manual audit overhead in half.',
+      'African payment platform for bill pay, airtime recharge, and merchant payments, led end to end from architecture and state management through App Store and Google Play release.',
+      'Raised crash-free sessions to 99.2% in Sentry and Firebase Crashlytics, built a role-based admin reconciliation dashboard (<2s/txn APIs), and redesigned onboarding and wallet flows (+25% retention, −30% support complaints).',
     ],
-    emphasis: 'automated settlement reconciliation that cut manual audit overhead in half.',
-    tags: ['React Native', 'Expo', 'Redux Toolkit', 'TypeScript', 'Kotlin', 'Swift'],
+    emphasis: 'Raised crash-free sessions to 99.2% in Sentry and Firebase Crashlytics,',
+    tags: ['React Native', 'Expo', 'Redux Toolkit', 'TypeScript', 'Kotlin', 'Swift', 'Sentry', 'Crashlytics'],
     hits: [
       { v: '99.2%', k: 'crash-free stability' },
-      { v: '<2s',   k: 'transaction speed' },
-      { v: '−50%',  k: 'audit overhead' },
+      { v: '<2s',   k: 'avg transaction API' },
+      { v: '−30%',  k: 'support complaints' },
     ],
   },
   {
@@ -241,7 +244,7 @@ export const webPlatforms = [
     url: 'https://itspaydai.com',
     displayUrl: 'itspaydai.com',
     stage: { label: 'LIVE WEB APP', tone: 'live' },
-    meta: 'Frontend Engineer · ItsPaydai · 2024',
+    meta: 'Software Developer · ItsPaydai · Feb to Sep 2023',
     image: '/Image/itspaydai.png',
     logo: '/Image/company/itspaydai-logo.png',
     desc: 'Automated sales commission management platform with instant Stripe & PayPal batch disbursements, slashing manual accounting time by 75%.',
@@ -297,26 +300,26 @@ export const contact = {
 
 export const boardMeta = {
   title: 'The board',
-  line: '14 builds · 2022 to 2026 · last update: Kabu submitted for store review, 04 Sep 2026',
+  line: '17 builds · 2022 to 2026 · synced with latest CV (Dec 2026)',
   sorts: ['Complexity', 'Recent', 'Impact'],
 };
 
 export const scoreboard = [
-  { value: '99.2%', label: 'Best crash-free rate',  note: 'Swiftpoint & Glamorgram, held through production releases', tone: 'clay', wide: true },
+  { value: '99.2%', label: 'Best crash-free rate',  note: 'Swiftpoint & Glamorgram, monitored via Sentry & Crashlytics', tone: 'clay', wide: true },
   { value: '$70K',  label: 'Settled monthly',       note: 'BlockEx, four currencies' },
-  { value: '14',    label: 'Builds on the board',   note: '11 mobile, 3 web. One native Kotlin.', tone: 'sky' },
-  { value: '4.6y',  label: 'In production code',    note: 'Feb 2022 to Sep 2026', tone: 'butter' },
+  { value: '17',    label: 'Builds on the board',   note: '12 mobile, 5 web. Two native Kotlin.', tone: 'sky' },
+  { value: '4+ yrs', label: 'In production code',   note: 'Feb 2022 to Aug 2026', tone: 'butter' },
 ];
 
-/** Stack coverage across the 14 builds. Counted, not estimated. */
+/** Stack coverage across the 17 builds. Counted, not estimated. */
 export const stackCoverage = [
-  { label: 'TypeScript',         count: 12, of: 14, tone: 'olive' },
-  { label: 'React Native, Expo', count: 11, of: 14, tone: 'olive' },
-  { label: 'Redux Toolkit',      count: 10, of: 14, tone: 'sky' },
-  { label: 'Payments rails',     count: 6,  of: 14, tone: 'clay' },
-  { label: 'Maps, geolocation',  count: 3,  of: 14, tone: 'sky' },
-  { label: 'Kotlin, native',     count: 2,  of: 14, tone: 'clay' },
-  { label: 'Supabase, edge',     count: 2,  of: 14, tone: 'sky' },
+  { label: 'TypeScript',         count: 12, of: 17, tone: 'olive' },
+  { label: 'Redux Toolkit',      count: 11, of: 17, tone: 'sky' },
+  { label: 'React Native, Expo', count: 10, of: 17, tone: 'olive' },
+  { label: 'Payments rails',     count: 6,  of: 17, tone: 'clay' },
+  { label: 'Kotlin, native',     count: 3,  of: 17, tone: 'clay' },
+  { label: 'Maps, geolocation',  count: 2,  of: 17, tone: 'sky' },
+  { label: 'Supabase, edge',     count: 2,  of: 17, tone: 'sky' },
 ];
 
 export const storeRecord = [
@@ -363,6 +366,9 @@ export const shortNames = {
   powerplay:   'Powerplay',
   proptibaank: 'Proptibaank',
   empirestar:  'Empirestar',
+  loveletter:  'Loveletter',
+  blackbox:    'Blackbox',
+  moonlight:   'Moonlight',
 };
 
 /** One-line descriptors for the register table, keyed by project id. */
@@ -371,7 +377,7 @@ export const blurbs = {
   talstrike:   'Athlete video reels, scout pipeline',
   nididrive:   'Dispatch, geofencing, push alerts',
   kabu:        'Chauffeur marketplace, live trips',
-  swiftpoint:  'Bills, airtime, merchant checkout',
+  swiftpoint:  'Bills, airtime, role-based reconciliation',
   swiift:      'Everyday crypto wallet, virtual cards',
   blockex:     'B2B exchange, Supabase Edge backend',
   gumshoe:     'Kotlin telematics, acoustic DSP',
@@ -381,6 +387,9 @@ export const blurbs = {
   powerplay:   'BLE lighting control, energy telemetry',
   proptibaank: 'Fractional real estate staking',
   empirestar:  'Live audition streaming, voting',
+  loveletter:  'CCTV crash subrogation web tool',
+  blackbox:    'Vue.js fleet management system',
+  moonlight:   'Android TV app, Jetpack Compose & ExoPlayer',
 };
 
 /** Stage presentation for the register table and work blocks. */

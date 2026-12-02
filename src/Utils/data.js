@@ -1,140 +1,86 @@
 export const personalInfo = {
   name: "Leonard Egbaaibon",
-  title: "Frontend Engineer | Mobile Developer | Product Designer",
-  bio: "Specializing in building high-performance cross-platform mobile apps, reactive web platforms, and intuitive digital experiences. Experienced in shipping scalable production systems across fintech, mobility, venture studios, and decentralized tech.",
+  title: "Senior Frontend and Mobile Engineer | React, React Native, TypeScript, iOS & Android",
+  bio: "Frontend and mobile engineer with 4+ years of experience building and shipping production web and mobile applications across fintech, proptech, mobility and marketplace products. Specialised in React, React Native and TypeScript, with multiple apps published to the App Store and Google Play. Owns mobile delivery end to end, from architecture and state management through release and post-launch monitoring in Sentry and Firebase Crashlytics.",
   location: "Lagos, Nigeria • Available Globally",
   email: "legbaaibon@gmail.com",
+  phone: "08101433965",
   github: "https://github.com/leonardegbaaibon",
   linkedin: "https://www.linkedin.com/in/leonard-egbaaibon/",
-  livePortfolio: "https://myportfolio-one-dusky.vercel.app",
+  livePortfolio: "https://leo.egbaaibon.com",
   youtube: "https://www.youtube.com/@yor-dev",
   scheduling: "https://calendly.com/legbaaibon",
-  resumeUrl: "/Image/Leonard_Egbaaibon_Resume.pdf",
+  resumeUrl: "/Image/Leonard_Egbaaibon_Frontend_Mobile_CV.pdf",
 };
 
 export const heroStats = [
   { label: "Crash-Free Rate", value: "99.2%", subtext: "Swiftpoint production release" },
   { label: "Monthly Volume", value: "$70K+", subtext: "Processed on Blockex.trade" },
   { label: "Production Apps", value: "10+", subtext: "Mobile & Web deployed" },
-  { label: "Years Experience", value: "4+", subtext: "Engineering & Product" },
+  { label: "Years Experience", value: "4+", subtext: "Frontend & Mobile Engineering" },
 ];
 
 export const skillsCategories = [
   {
+    category: "Core & Web Frontend",
+    description: "Modern, responsive, and accessible web applications built with scalable component architectures.",
+    skills: [
+      { name: "React", level: "Expert", highlight: true },
+      { name: "TypeScript", level: "Expert", highlight: true },
+      { name: "JavaScript", level: "Expert", highlight: true },
+      { name: "Next.js", level: "Expert", highlight: true },
+      { name: "Redux Toolkit", level: "Expert", highlight: true },
+      { name: "Tailwind CSS", level: "Expert", highlight: true },
+      { name: "HTML5 & CSS3", level: "Expert" },
+      { name: "Vue.js", level: "Advanced" },
+      { name: "Angular", level: "Proficient" },
+    ]
+  },
+  {
     category: "Mobile Architecture",
-    description: "Native & cross-platform mobile app development with robust state management and offline-first performance.",
+    description: "Native & cross-platform mobile app development with robust state management and App Store / Google Play delivery.",
     skills: [
       { name: "React Native", level: "Expert", highlight: true },
       { name: "Expo", level: "Expert", highlight: true },
       { name: "Kotlin", level: "Advanced", highlight: true },
       { name: "Jetpack Compose", level: "Advanced" },
-      { name: "Swift", level: "Advanced" },
-      { name: "SwiftUI", level: "Proficient" },
+      { name: "Swift & SwiftUI", level: "Advanced" },
       { name: "Flutter", level: "Proficient" },
+      { name: "ExoPlayer", level: "Advanced" },
+      { name: "Google Maps API & Push Notifications", level: "Expert" },
       { name: "App Store & Play Store Deployment", level: "Expert", highlight: true },
     ]
   },
   {
-    category: "Web & Frontend",
-    description: "Modern, responsive, and accessible web applications built with scalable component architectures.",
-    skills: [
-      { name: "ReactJS", level: "Expert", highlight: true },
-      { name: "Next.js", level: "Expert", highlight: true },
-      { name: "TypeScript", level: "Expert", highlight: true },
-      { name: "JavaScript", level: "Expert" },
-      { name: "Vue.js", level: "Advanced" },
-      { name: "Angular", level: "Proficient" },
-      { name: "Tailwind CSS", level: "Expert", highlight: true },
-      { name: "Redux / Redux Toolkit", level: "Expert", highlight: true },
-    ]
-  },
-  {
-    category: "Backend & Database",
-    description: "Serverless functions, real-time messaging, and high-throughput data layers.",
+    category: "Backend, Data & Payments",
+    description: "Integration-level serverless functions, real-time messaging, and payment transaction systems.",
     skills: [
       { name: "Supabase & Edge Functions", level: "Expert", highlight: true },
       { name: "Firebase", level: "Advanced" },
+      { name: "REST APIs & WebSockets", level: "Expert", highlight: true },
       { name: "SQL", level: "Advanced" },
-      { name: "MongoDB", level: "Advanced" },
-      { name: "Redis", level: "Proficient" },
-      { name: "C#", level: "Intermediate" },
-      { name: "Java", level: "Advanced" },
+      { name: "MongoDB & Redis", level: "Advanced" },
+      { name: "Stripe & PayPal APIs", level: "Advanced", highlight: true },
+      { name: "In-App Payments & Wallet Systems", level: "Expert" },
+      { name: "Java & C#", level: "Intermediate" },
     ]
   },
   {
-    category: "Product & Infrastructure",
-    description: "Modern tooling, CI/CD pipelines, crash reporting, and user experience design.",
+    category: "Monitoring, Quality & Tooling",
+    description: "Post-launch observability, performance profiling, CI/CD pipelines, and collaborative delivery.",
     skills: [
+      { name: "Sentry & Firebase Crashlytics", level: "Expert", highlight: true },
+      { name: "Debugging & Performance Profiling", level: "Expert", highlight: true },
+      { name: "Unit & Integration Testing", level: "Advanced" },
+      { name: "Git, GitHub Actions & CI/CD", level: "Expert" },
+      { name: "Vite", level: "Expert" },
       { name: "Figma & UI/UX Design", level: "Expert", highlight: true },
-      { name: "Git / GitHub Actions", level: "Expert" },
-      { name: "Sentry Error Tracking", level: "Advanced" },
-      { name: "Stripe & PayPal APIs", level: "Advanced" },
-      { name: "WebSockets & Real-Time", level: "Expert" },
+      { name: "Agile Development & Code Review", level: "Expert" },
     ]
   }
 ];
 
 export const workExperience = [
-  {
-    company: "Incenvia",
-    position: "Software Engineer",
-    type: "Part-time",
-    location: "Remote",
-    duration: "Mar 2026 – Present",
-    website: "https://incenvia.com",
-    brandColor: "#10B981",
-    brandAccent: "#34D399",
-    bgGradient: "from-[#0A2218] via-[#091822] to-[#070D16]",
-    logo: "/Image/company/incenvia-logo.png",
-    headline: "Global Talent Outsourcing & High-Impact Engineering",
-    tagline: "Global talent outsourcing platform connecting businesses with vetted remote engineering talent.",
-    description: "Leading mobile engineering for client products under Incenvia's global talent network.",
-    achievements: [
-      "Building Kabu, a premium chauffeur and car rental marketplace mobile app for Lagos, currently under review on the App Store and Google Play.",
-      "Developing the rider booking flow, including destination entry, ride/driver-hire selection, and live trip tracking.",
-      "Engineered responsive map interfaces and trip lifecycle state machines for seamless booking execution."
-    ],
-    technologies: ["React Native", "TypeScript", "Redux", "Google Maps API", "App Store Deployment", "Play Store"],
-    projects: [
-      {
-        name: "Kabu Chauffeur Marketplace",
-        description: "Premium chauffeur and car rental app for Lagos with live trip tracking and driver hiring workflows.",
-        tech: ["React Native", "TypeScript", "Redux"],
-        image: "/Image/project/kabu-splash.png",
-        liveLink: "https://incenvia.com"
-      }
-    ]
-  },
-  {
-    company: "Baye Capital",
-    position: "Mobile Engineer",
-    type: "Full-time",
-    location: "Remote",
-    duration: "Feb 2026 – Present",
-    website: "https://bayecapital.com",
-    brandColor: "#E5C07B",
-    brandAccent: "#FDE68A",
-    bgGradient: "from-[#241D10] via-[#18161D] to-[#080B14]",
-    logo: "/Image/company/baye.png",
-    headline: "“Nothing else in the world is so powerful as an idea whose time has come.”",
-    tagline: "African-focused venture studio (est. 2013); building mobile apps for its portfolio ventures.",
-    description: "Developing production mobile applications for flagship proptech and marketplace ventures in the Baye Capital studio portfolio.",
-    achievements: [
-      "Building the mobile application for Buildsure, a flagship proptech venture under Baye Capital's venture studio.",
-      "Architected intuitive property listing, search filters, interactive mapping, and viewing-scheduling flows.",
-      "Integrated secure buyer-agent communication channels with real-time status updates."
-    ],
-    technologies: ["React Native", "TypeScript", "Redux", "Tailwind CSS", "RESTful APIs"],
-    projects: [
-      {
-        name: "Buildsure Proptech",
-        description: "Mobile property search, interactive listings, and in-person viewing booking system.",
-        tech: ["React Native", "TypeScript", "Redux"],
-        image: "/Image/project/buildsure-preview.png",
-        liveLink: "https://bayecapital.com"
-      }
-    ]
-  },
   {
     company: "Talstrike",
     position: "Software Engineer",
@@ -147,11 +93,11 @@ export const workExperience = [
     bgGradient: "from-[#0A1F20] via-[#09182A] to-[#080E1A]",
     logo: "/Image/company/talstrike-logo.png",
     headline: "SPEED. SKILL. PRECISION. CONNECTION.",
-    tagline: "Talstrike opens new doors for tennis players, athletes, and coaches to connect with teams, scouts, and opportunities worldwide.",
-    description: "Improved mobile stability and built the high-performance video streaming foundation for the next-generation sports talent app.",
+    tagline: "Sports networking platform connecting athletes, coaches and scouts worldwide.",
+    description: "Resolved critical production bugs in V1 and scoped the architecture for Talstrike V2.",
     achievements: [
-      "Resolved critical stability bugs in the production mobile app, optimizing low-latency video feed rendering and athlete profile discovery.",
-      "Kickstarted the technical build-out of Talstrike V2, scoping architecture, modular component structure, and video pipeline.",
+      "Resolved critical production bugs in the React Native V1 mobile app, improving stability for athlete and scout users.",
+      "Scoped the technical build-out of Talstrike V2 and defined the architecture for the next release.",
       "Engineered athlete showcase reels and direct scout messaging channels to bridge talent with global sporting opportunities."
     ],
     technologies: ["React Native", "TypeScript", "Redux", "Video Streaming", "RESTful APIs"],
@@ -170,19 +116,19 @@ export const workExperience = [
     position: "Mobile Engineer",
     type: "Full-time",
     location: "Remote",
-    duration: "2026",
+    duration: "May 2026 – Aug 2026",
     website: "https://www.glamorgram.com",
     brandColor: "#E07A70",
     brandAccent: "#F8D7D0",
     bgGradient: "from-[#2A1414] via-[#1E1116] to-[#0A0D18]",
     logo: "/Image/company/glamorgram-icon.png",
     headline: "Smarter Scheduling for Modern Beauty Businesses.",
-    tagline: "Book appointments, collect payments, and automate your daily admin, so every client experience feels seamless.",
-    description: "Engineered core appointment scheduling, calendar synchronization, and payment pipelines for beauty professionals.",
+    tagline: "Scheduling and payments platform for beauty businesses.",
+    description: "Built the official Android and iOS app, in-app payment collection, and admin automation tooling.",
     achievements: [
-      "Built the official Android and iOS app, including the friction-free client appointment booking flow.",
-      "Implemented in-app payment collection and admin automation for beauty business owners to streamline revenue operations.",
-      "Designed calendar scheduling with real-time slot conflict resolution and automated push reminders."
+      "Built the official Android and iOS application in React Native and Expo, including the client-facing appointment booking flow.",
+      "Implemented in-app payment collection for beauty business owners.",
+      "Built admin automation tooling for business owners with real-time calendar conflict resolution and automated push reminders."
     ],
     technologies: ["React Native", "Expo", "TypeScript", "Redux", "Stripe API", "Mobile Payments"],
     projects: [
@@ -192,6 +138,97 @@ export const workExperience = [
         tech: ["React Native", "Expo", "TypeScript", "Redux"],
         image: "/Image/company/glamorgram-icon.png",
         liveLink: "https://www.glamorgram.com"
+      }
+    ]
+  },
+  {
+    company: "Baye Capital",
+    position: "Mobile Engineer",
+    type: "Full-time",
+    location: "Remote",
+    duration: "Feb 2026 – Aug 2026",
+    website: "https://bayecapital.com",
+    brandColor: "#E5C07B",
+    brandAccent: "#FDE68A",
+    bgGradient: "from-[#241D10] via-[#18161D] to-[#080B14]",
+    logo: "/Image/company/baye.png",
+    headline: "“Nothing else in the world is so powerful as an idea whose time has come.”",
+    tagline: "African venture studio building mobile products for its portfolio ventures.",
+    description: "Built the Buildsure proptech mobile app and owned frontend architecture and Redux state management.",
+    achievements: [
+      "Built the Buildsure mobile application in React Native and TypeScript, a proptech venture, covering property listing, search and viewing-scheduling flows.",
+      "Owned frontend architecture and Redux state management for the app.",
+      "Worked directly with product and design on user-facing flows and secure buyer-agent communication channels."
+    ],
+    technologies: ["React Native", "TypeScript", "Redux", "Tailwind CSS", "RESTful APIs"],
+    projects: [
+      {
+        name: "Buildsure Proptech",
+        description: "Mobile property search, interactive listings, and in-person viewing booking system.",
+        tech: ["React Native", "TypeScript", "Redux"],
+        image: "/Image/project/buildsure-preview.png",
+        liveLink: "https://bayecapital.com"
+      }
+    ]
+  },
+  {
+    company: "Incenvia",
+    position: "Software Engineer",
+    type: "Part-time",
+    location: "Remote",
+    duration: "Mar 2026 – Jun 2026",
+    website: "https://incenvia.com",
+    brandColor: "#10B981",
+    brandAccent: "#34D399",
+    bgGradient: "from-[#0A2218] via-[#091822] to-[#070D16]",
+    logo: "/Image/company/incenvia-logo.png",
+    headline: "Global Talent Outsourcing & High-Impact Engineering",
+    tagline: "Global talent outsourcing platform for vetted remote engineering, design and product talent.",
+    description: "Built Kabu, a Lagos chauffeur and car rental marketplace app, and submitted it to both stores.",
+    achievements: [
+      "Built Kabu, a premium chauffeur and car rental marketplace app for the Lagos market, in React Native and TypeScript, and submitted it to App Store and Google Play review.",
+      "Developed the end-to-end rider booking flow, covering destination entry and ride and driver-hire selection.",
+      "Implemented live trip tracking with responsive map interfaces and trip lifecycle state machines."
+    ],
+    technologies: ["React Native", "TypeScript", "Redux", "Google Maps API", "App Store Deployment", "Play Store"],
+    projects: [
+      {
+        name: "Kabu Chauffeur Marketplace",
+        description: "Premium chauffeur and car rental app for Lagos with live trip tracking and driver hiring workflows.",
+        tech: ["React Native", "TypeScript", "Redux"],
+        image: "/Image/project/kabu-splash.png",
+        liveLink: "https://incenvia.com"
+      }
+    ]
+  },
+  {
+    company: "Swiftpoint",
+    position: "Lead Mobile Developer",
+    type: "Full-time",
+    location: "Remote",
+    duration: "Jun 2025 – Jan 2026",
+    website: "https://swiftpoint.io",
+    brandColor: "#3B82F6",
+    brandAccent: "#60A5FA",
+    bgGradient: "from-[#0D1B36] via-[#0E1629] to-[#080C17]",
+    logo: "/Image/company/swiftpoint-logo.png",
+    headline: "African Bill Pay, Airtime & Merchant Payments",
+    tagline: "Fintech payment platform for bill pay, airtime and merchant payments across Africa.",
+    description: "Led React Native and Expo mobile delivery end to end, reaching 99.2% crash-free sessions.",
+    achievements: [
+      "Led React Native and Expo mobile development end to end, from architecture and state management through release to the App Store and Google Play.",
+      "Raised crash-free sessions to 99.2%, monitored through Sentry and Firebase Crashlytics.",
+      "Built a role-based admin dashboard for transaction monitoring and reconciliation, integrating APIs averaging under 2 seconds per transaction.",
+      "Redesigned onboarding and wallet flows, increasing active user retention by 25% and reducing support complaints by 30%."
+    ],
+    technologies: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Kotlin", "Swift", "Sentry", "Firebase Crashlytics"],
+    projects: [
+      {
+        name: "Swiftpoint Fintech",
+        description: "Multi-currency wallet, bill pay, airtime, and role-based reconciliation platform with 99.2% crash-free stability.",
+        tech: ["React Native", "Expo", "Redux Toolkit", "TypeScript"],
+        image: "/Image/company/swiftpoint-logo.png",
+        liveLink: "https://swiftpoint.io"
       }
     ]
   },
@@ -227,7 +264,7 @@ export const workExperience = [
   },
   {
     company: "NidiDrive",
-    position: "Mobile Developer",
+    position: "Mobile Engineer",
     type: "Contract",
     location: "Remote",
     duration: "Aug 2025 – Nov 2025",
@@ -237,14 +274,14 @@ export const workExperience = [
     bgGradient: "from-[#2A1215] via-[#1A1020] to-[#0C0F1D]",
     logo: "/Image/nidi.svg",
     headline: "An On-Demand Chauffeur, Emergency and Logistic Company",
-    tagline: "Your top-tier mobility marketplace, dedicated to slashing transportation expenses for individuals and businesses.",
-    description: "Focused on mobile performance tuning, real-time geolocation tracking, and battery-efficient location subscriptions.",
+    tagline: "Ride-hailing and mobility logistics platform dedicated to lowering transportation expenses.",
+    description: "Cut crash rates by 40% and app load times by 35% with live Google Maps tracking and push alerts.",
     achievements: [
-      "Reduced crash rates by 40% and cut app load times by 35% through aggressive debugging, map clustering, and state refactoring.",
-      "Added real-time location tracking and push notification alerts, boosting daily active users by 20%.",
-      "Optimized background geolocation tracking for driver and passenger battery longevity."
+      "Reduced crash rates by 40%, measured in Firebase Crashlytics, through targeted debugging, profiling and refactoring.",
+      "Cut app load times by 35% through profiling and refactoring.",
+      "Implemented real-time location tracking (Google Maps API) and push notifications, increasing daily active users by 20%."
     ],
-    technologies: ["React Native", "TypeScript", "Firebase", "Google Maps API", "Push Notifications"],
+    technologies: ["React Native", "TypeScript", "Firebase", "Firebase Crashlytics", "Google Maps API", "Push Notifications"],
     projects: [
       {
         name: "NidiDrive Transit & Logistics",
@@ -267,11 +304,11 @@ export const workExperience = [
     bgGradient: "from-[#081E2E] via-[#091526] to-[#070D18]",
     logo: "/Image/company/blockex-logo.png",
     headline: "One wallet for your finances — send globally, spend and settle locally.",
-    tagline: "BlockEx — the money app for automation builders ($70k+ monthly trading volume).",
-    description: "Built high-availability trading frontends, automated custody solutions, and serverless backend edge services.",
+    tagline: "Blockchain B2B remittance platform handling $70,000+ monthly volume across 4+ currencies.",
+    description: "Built the frontend and serverless Supabase backend processing 10,000+ monthly transactions at 99.9% uptime.",
     achievements: [
-      "Built the frontend and a serverless Supabase backend processing 10k+ transactions/month at 99.9% uptime.",
-      "Implemented secure authentication and multi-asset wallet management, cutting fraud incidents by 40%.",
+      "Built the frontend and a serverless Supabase backend processing 10,000+ transactions per month at 99.9% uptime.",
+      "Implemented secure authentication and wallet management for the platform.",
       "Created CryptoLens AI for real-time portfolio analytics and market movement alerts."
     ],
     technologies: ["React", "Supabase", "Supabase Edge Functions", "Tailwind CSS", "Capacitor", "TypeScript", "WebSocket"],
@@ -294,7 +331,7 @@ export const workExperience = [
   },
   {
     company: "Tsaron Technologies",
-    position: "Software Engineer",
+    position: "Mobile Engineer",
     type: "Full-time",
     location: "Remote",
     duration: "Nov 2023 – Aug 2024",
@@ -304,21 +341,34 @@ export const workExperience = [
     bgGradient: "from-[#081C2E] via-[#081524] to-[#060C18]",
     logo: "/Image/gumshoe.png",
     initials: "TT",
-    headline: "Insurtech Telematics, Acoustic Distraction AI & Subrogation Claims",
-    tagline: "Enterprise insurtech and vehicle safety telematics platform for accident reconstruction, acoustic driver distraction detection, and subrogation claims.",
-    description: "Built the Gumshoe native Android telematics engine and digital signal processing pipelines for acoustic driver distraction detection and automated insurance subrogation claims.",
+    headline: "Insurtech Telematics, Crash Subrogation & Fleet Systems",
+    tagline: "Vehicle safety telematics, crash subrogation tooling, and fleet management platform.",
+    description: "Built Gumshoe (Kotlin acoustic distraction detection), Loveletter (CCTV subrogation tool), and Blackbox (Vue.js fleet management).",
     achievements: [
-      "Built Gumshoe: Kotlin Android insurtech telematics app detecting driver in-cabin phone distraction via acoustic signal processing and motion sensor fusion.",
-      "Engineered automated First Notice of Loss (FNOL) and insurance subrogation claims generation, creating tamper-evident accident reconstruction packets.",
-      "Optimized DSP signal processing pipeline on mobile devices, reducing false-positive safety and distraction alerts by 60%."
+      "Built Gumshoe, a Kotlin Android application that detects driver distraction via acoustic signals, with Redux-managed real-time data streams, cutting false positives by 60%.",
+      "Delivered Loveletter, a CCTV-based crash subrogation web tool.",
+      "Delivered Blackbox, a Vue.js fleet management system."
     ],
-    technologies: ["Kotlin", "Android Native", "Redux", "Digital Signal Processing", "Insurtech", "Tailwind CSS"],
+    technologies: ["Kotlin", "Android Native", "Redux", "Vue.js", "Tailwind CSS", "Digital Signal Processing"],
     projects: [
       {
         name: "Gumshoe Insurtech Telematics",
         description: "Acoustic in-cabin driver distraction detection, real-time accident telemetry reconstruction, and automated insurance subrogation claim processing.",
         tech: ["Kotlin", "Redux", "Native Android", "DSP AI", "Subrogation"],
         image: "/Image/gumshoe.png",
+        liveLink: "https://www.tsaron.com"
+      },
+      {
+        name: "Loveletter Crash Subrogation",
+        description: "CCTV-based crash subrogation web tool for reviewing collision footage and generating verifiable claims packets.",
+        tech: ["React", "Tailwind CSS", "Video Telemetry"],
+        image: "/Image/loveletter.png",
+        liveLink: "https://www.tsaron.com"
+      },
+      {
+        name: "Blackbox Fleet Management",
+        description: "Vue.js fleet management dashboard for monitoring vehicle health, trip telemetry, and driver safety events.",
+        tech: ["Vue.js", "Tailwind CSS", "Redux"],
         liveLink: "https://www.tsaron.com"
       }
     ]
@@ -335,12 +385,12 @@ export const workExperience = [
     bgGradient: "from-[#14122B] via-[#0E1224] to-[#070B16]",
     logo: "/Image/company/itspaydai-logo.png",
     headline: "Automated Commission & Payout Rails",
-    tagline: "Automated commission management platform (fintech / payment automation).",
-    description: "Built core payment computation engines, real-time ledger dashboards, and multi-gateway disbursements.",
+    tagline: "Automated commission management and payment automation platform.",
+    description: "Built the core commission engine and real-time Stripe/PayPal payment dashboard, cutting processing time by 75%.",
     achievements: [
-      "Built the core commission calculation engine and a real-time payment tracking dashboard integrating Stripe and PayPal.",
-      "Cut payment processing time by 75% through end-to-end payout automation.",
-      "Implemented WebSocket live status channels for sales reps to view instant commission payouts."
+      "Built the core commission engine and a real-time payment tracking dashboard integrating Stripe and PayPal.",
+      "Reduced payment processing time by 75% through end-to-end automation.",
+      "Implemented WebSocket live status channels for sales teams to track instant payouts."
     ],
     technologies: ["React", "Redux", "Stripe API", "PayPal API", "WebSockets", "TypeScript"],
     projects: [
@@ -357,28 +407,34 @@ export const workExperience = [
     company: "MO Group",
     position: "Software Developer",
     type: "Contract",
-    location: "HQ - Tübingen, Germany (Remote)",
-    duration: "Feb 2022 – Jan 2023",
+    location: "Lagos, Nigeria",
+    duration: "Feb 2022 – Oct 2022",
     website: "https://proptibaank.com",
     brandColor: "#EF4444",
     brandAccent: "#F87171",
     bgGradient: "from-[#2A0E10] via-[#1B1114] to-[#0A0D18]",
     initials: "MO",
-    headline: "Fractional Real-Estate & Asset Tokenization",
-    tagline: "Fintech asset tokenization and media streaming applications.",
-    description: "Developed fractional real-estate investment mobile solutions and asset staking systems.",
+    headline: "Fractional Real-Estate & Android TV Media",
+    tagline: "Fractional real-estate investment and Android TV entertainment applications.",
+    description: "Built Proptibaank in React and React Native, migrated builds to Vite (-40% bundle), and built Moonlight Android TV.",
     achievements: [
-      "Built Proptibaank: cross-platform fractional real-estate investment app (React/React Native), improving engagement by 30% and cutting bundle size 40% via Vite.",
-      "Engineered responsive investment flows and portfolio yield calculators with offline caching.",
-      "Implemented secure biometric authentication and real-time asset pricing feeds."
+      "Built Proptibaank, a cross-platform fractional real-estate investment app in React and React Native, improving engagement by 30%.",
+      "Cut bundle size by 40% by migrating the build to Vite.",
+      "Built Moonlight, an Android TV entertainment app using Jetpack Compose and ExoPlayer for lean-back media browsing."
     ],
-    technologies: ["React", "React Native", "Expo", "Redux", "Vite", "Tailwind CSS"],
+    technologies: ["React", "React Native", "Jetpack Compose", "Kotlin", "ExoPlayer", "Vite"],
     projects: [
       {
         name: "Proptibaank Fractional Real Estate",
         description: "Mobile investment portal for fractional property staking and yield distributions.",
-        tech: ["React Native", "Expo", "Redux", "Vite"],
+        tech: ["React Native", "React", "Vite"],
         image: "/Image/proptibaank.png",
+        liveLink: "https://proptibaank.com"
+      },
+      {
+        name: "Moonlight Android TV",
+        description: "Lean-back Android TV entertainment application built with Jetpack Compose and ExoPlayer.",
+        tech: ["Kotlin", "Jetpack Compose", "ExoPlayer"],
         liveLink: "https://proptibaank.com"
       }
     ]
@@ -471,15 +527,15 @@ export const projectsData = [
     category: "Mobile",
     company: "NidiDrive",
     stage: "Production",
-    role: "Mobile Developer",
+    role: "Mobile Engineer",
     year: "2025",
     complexityScore: 96,
     complexityRank: "Ultra High Complexity",
     isLive: true,
     description: "On-demand chauffeur dispatch, emergency transit, and mobility logistics application featuring sub-second coordinate streaming, background geofencing, and driver routing.",
     problemFraming: "Optimizing high-frequency geolocation tracking and map clustering while reducing mobile battery consumption by 40% over long driver shifts.",
-    technologies: ["React Native", "TypeScript", "Firebase", "Google Maps API", "Push Notifications"],
-    tags: ["React Native", "TypeScript", "Firebase", "Google Maps", "Geofencing"],
+    technologies: ["React Native", "TypeScript", "Firebase", "Firebase Crashlytics", "Google Maps API", "Push Notifications"],
+    tags: ["React Native", "TypeScript", "Firebase", "Crashlytics", "Google Maps", "Geofencing"],
     imagePath: "/Image/nidi.svg",
     image: "/Image/nidi.svg",
     logo: "/Image/nidi.svg",
@@ -487,11 +543,11 @@ export const projectsData = [
     liveLink: "https://nididrive.com",
     liveUrl: "https://nididrive.com",
     isPrivate: true,
-    highlights: ["40% lower battery drain", "Sub-second GPS dispatch", "Live coordinate streaming"],
+    highlights: ["40% lower crash rate", "35% faster load times", "+20% daily active users"],
     keyFeatures: [
-      "Engineered real-time driver-rider coordinate streaming and background geofencing.",
-      "Cut app load times by 35% and eliminated crash regressions through state refactoring.",
-      "Integrated push notification dispatch system boosting daily active trips by 20%."
+      "Reduced crash rates by 40% in Firebase Crashlytics through targeted debugging, profiling and refactoring.",
+      "Cut app load times by 35% through profiling and refactoring.",
+      "Implemented real-time location tracking (Google Maps API) and push notifications, boosting DAU by 20%."
     ]
   },
   {
@@ -502,14 +558,14 @@ export const projectsData = [
     company: "Swiftpoint",
     stage: "Production",
     role: "Lead Mobile Developer",
-    year: "2025",
+    year: "2025-2026",
     complexityScore: 95,
     complexityRank: "High Complexity",
     isLive: true,
     description: "African payment and financial operations platform offering bill payments, instant airtime recharge, peer-to-peer transfers, and multi-gateway merchant checkout processing.",
     problemFraming: "Architecting a high-throughput mobile payment gateway with automated reconciliation and role-based access control, achieving 99.2% crash-free session stability and sub-2s transaction speeds.",
-    technologies: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Kotlin", "Swift"],
-    tags: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Kotlin", "Swift"],
+    technologies: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Kotlin", "Swift", "Sentry", "Firebase Crashlytics"],
+    tags: ["React Native", "Expo", "Redux Toolkit", "TypeScript", "Sentry", "Crashlytics"],
     imagePath: "/Image/company/swiftpoint-logo.png",
     image: "/Image/company/swiftpoint-logo.png",
     logo: "/Image/company/swiftpoint-logo.png",
@@ -519,11 +575,12 @@ export const projectsData = [
     apkUrl: "/apk/spacepay-latest.apk",
     version: "2.1.0",
     isPrivate: true,
-    highlights: ["99.2% crash-free stability", "<2s transaction times", "Role-based reconciliation"],
+    highlights: ["99.2% crash-free stability", "<2s transaction times", "+25% retention, −30% complaints"],
     keyFeatures: [
-      "Engineered multi-currency wallet and airtime/bill payment modules with 99.2% crash-free stability.",
-      "Built automated settlement reconciliation cutting manual audit overhead by 50%.",
-      "Optimized native bridging with Kotlin and Swift for instant biometric payment confirmations."
+      "Led React Native and Expo mobile development end to end through release to App Store and Google Play.",
+      "Raised crash-free sessions to 99.2%, monitored through Sentry and Firebase Crashlytics.",
+      "Built a role-based admin dashboard for transaction monitoring and reconciliation (<2s/txn APIs).",
+      "Redesigned onboarding and wallet flows, lifting active user retention by 25% and cutting support complaints by 30%."
     ]
   },
   {
@@ -626,14 +683,14 @@ export const projectsData = [
     category: "Web",
     company: "ItsPaydai",
     stage: "Completed",
-    role: "Frontend Engineer",
-    year: "2024",
+    role: "Software Developer",
+    year: "2023",
     complexityScore: 88,
     complexityRank: "High Complexity",
     isLive: true,
-    description: "Automated sales commission management platform with instant Stripe and PayPal payout automation, reducing manual accounting time by 75%.",
+    description: "Automated sales commission management platform with instant Stripe and PayPal payout automation, reducing payment processing time by 75%.",
     problemFraming: "Automating multi-tier sales commission reconciliation and direct batch payouts with full ledger auditability.",
-    technologies: ["React", "TypeScript", "Redux", "Stripe API", "PayPal API"],
+    technologies: ["React", "TypeScript", "Redux", "Stripe API", "PayPal API", "WebSockets"],
     tags: ["React", "TypeScript", "Stripe API", "PayPal API", "Redux"],
     imagePath: "/Image/itspaydai.png",
     image: "/Image/itspaydai.png",
@@ -657,15 +714,15 @@ export const projectsData = [
     category: "Mobile",
     company: "MO Group",
     stage: "Completed",
-    role: "Mobile Engineer",
-    year: "2024",
+    role: "Software Developer",
+    year: "2022",
     complexityScore: 86,
     complexityRank: "Medium-High Complexity",
     isLive: true,
-    description: "Cross-platform fintech mobile app for fractional real estate investments and asset staking with 50k+ active user accounts.",
-    problemFraming: "Designing an intuitive mobile onboarding and fractional property staking flow that lowered barriers for first-time retail investors.",
-    technologies: ["React Native", "Expo", "Redux", "MongoDB", "Node.js"],
-    tags: ["React Native", "Expo", "Redux", "MongoDB", "Fintech"],
+    description: "Cross-platform fractional real-estate investment app in React and React Native, improving engagement by 30% and cutting bundle size by 40% via Vite.",
+    problemFraming: "Designing an intuitive onboarding and fractional property investment flow while migrating the web build pipeline to Vite.",
+    technologies: ["React", "React Native", "Expo", "Redux", "Vite"],
+    tags: ["React Native", "React", "Redux", "Vite", "Fintech"],
     imagePath: "/Image/proptibaank.png",
     image: "/Image/proptibaank.png",
     logo: "/Image/Mogroup.png",
@@ -673,10 +730,10 @@ export const projectsData = [
     liveLink: "https://proptibaank.com",
     liveUrl: "https://proptibaank.com",
     isPrivate: true,
-    highlights: ["Fractional asset staking", "50k+ user accounts", "+30% user engagement"],
+    highlights: ["Fractional real estate", "40% smaller bundle", "+30% user engagement"],
     keyFeatures: [
-      "Engineered fractional property investment modules and staking yields calculator.",
-      "Optimized mobile bundle size by 40%."
+      "Engineered fractional property investment modules in React and React Native.",
+      "Cut bundle size by 40% by migrating the build to Vite."
     ]
   },
   {
@@ -686,7 +743,7 @@ export const projectsData = [
     category: "Mobile",
     company: "Tsaron Technologies",
     stage: "Completed",
-    role: "Mobile & Systems Engineer",
+    role: "Mobile Engineer",
     year: "2023-2024",
     complexityScore: 93,
     complexityRank: "High Complexity",
@@ -709,6 +766,87 @@ export const projectsData = [
       "Built native Kotlin Android acoustic detection engine to detect driver distraction and phone usage while driving.",
       "Engineered automated insurance subrogation pipeline converting telemetry impacts into verifiable claims reports.",
       "Optimized DSP signal processing pipeline reducing false-positive safety alerts by 60%."
+    ]
+  },
+  {
+    id: "loveletter",
+    name: "Loveletter Crash Subrogation",
+    title: "Loveletter Crash Subrogation",
+    category: "Web",
+    company: "Tsaron Technologies",
+    stage: "Completed",
+    role: "Mobile Engineer",
+    year: "2024",
+    complexityScore: 84,
+    complexityRank: "Medium-High Complexity",
+    isLive: false,
+    description: "CCTV-based crash subrogation web tool built at Tsaron Technologies for reviewing collision video evidence and preparing structured insurance claims packets.",
+    problemFraming: "Synchronizing multi-angle CCTV collision feeds with telematics timelines for rapid insurance subrogation review.",
+    technologies: ["React", "Tailwind CSS", "TypeScript", "Video Telemetry"],
+    tags: ["React", "Tailwind CSS", "Insurtech", "Subrogation"],
+    imagePath: "/Image/loveletter.png",
+    image: "/Image/loveletter.png",
+    logo: "/Image/gumshoe.png",
+    icon: "/Image/gumshoe.png",
+    liveLink: "https://www.tsaron.com",
+    liveUrl: "https://www.tsaron.com",
+    isPrivate: true,
+    highlights: ["CCTV crash analysis", "Subrogation claims", "Evidence timeline"],
+    keyFeatures: [
+      "Delivered CCTV-based crash subrogation web tool for incident frame review.",
+      "Structured claim verification workflows for insurance adjusters."
+    ]
+  },
+  {
+    id: "blackbox",
+    name: "Blackbox Fleet Management",
+    title: "Blackbox Fleet Management",
+    category: "Web",
+    company: "Tsaron Technologies",
+    stage: "Completed",
+    role: "Mobile Engineer",
+    year: "2024",
+    complexityScore: 83,
+    complexityRank: "Medium-High Complexity",
+    isLive: false,
+    description: "Vue.js fleet management system built at Tsaron Technologies for tracking fleet telemetry, vehicle health, and driver safety events.",
+    problemFraming: "Rendering real-time fleet status, trip logs, and safety alerts across large commercial vehicle rosters.",
+    technologies: ["Vue.js", "Tailwind CSS", "Redux", "RESTful APIs"],
+    tags: ["Vue.js", "Tailwind CSS", "Fleet Management", "Telematics"],
+    logo: "/Image/gumshoe.png",
+    icon: "/Image/gumshoe.png",
+    liveLink: "https://www.tsaron.com",
+    liveUrl: "https://www.tsaron.com",
+    isPrivate: true,
+    highlights: ["Fleet telemetry", "Vue.js dashboard", "Driver safety events"],
+    keyFeatures: [
+      "Delivered Vue.js fleet management system for real-time vehicle and safety monitoring.",
+      "Built responsive operational views for fleet dispatchers."
+    ]
+  },
+  {
+    id: "moonlight",
+    name: "Moonlight Android TV",
+    title: "Moonlight Android TV",
+    category: "Mobile",
+    company: "MO Group",
+    stage: "Completed",
+    role: "Software Developer",
+    year: "2022",
+    complexityScore: 82,
+    complexityRank: "Medium-High Complexity",
+    isLive: false,
+    description: "Android TV entertainment application built using Jetpack Compose and ExoPlayer for smooth lean-back media browsing and playback.",
+    problemFraming: "Designing D-pad focus navigation and low-latency adaptive video playback for 10-foot Android TV screens.",
+    technologies: ["Kotlin", "Jetpack Compose", "ExoPlayer", "Android Native"],
+    tags: ["Kotlin", "Jetpack Compose", "ExoPlayer", "Android TV"],
+    liveLink: "https://proptibaank.com",
+    liveUrl: "https://proptibaank.com",
+    isPrivate: true,
+    highlights: ["Jetpack Compose TV UI", "ExoPlayer streaming", "Lean-back navigation"],
+    keyFeatures: [
+      "Built Android TV entertainment interface with Jetpack Compose for 10-foot D-pad navigation.",
+      "Integrated ExoPlayer for adaptive lean-back media streaming."
     ]
   },
   {
@@ -893,9 +1031,10 @@ export const teachingExperience = {
 
 export const contactInfo = {
   email: "legbaaibon@gmail.com",
+  phone: "08101433965",
   github: "https://github.com/leonardegbaaibon",
   linkedin: "https://www.linkedin.com/in/leonard-egbaaibon/",
   youtube: "https://www.youtube.com/@yor-dev",
   scheduling: "https://calendly.com/legbaaibon",
-  livePortfolio: "https://myportfolio-one-dusky.vercel.app"
+  livePortfolio: "https://leo.egbaaibon.com"
 };

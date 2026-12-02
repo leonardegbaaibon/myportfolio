@@ -389,7 +389,7 @@ const Dashboard = () => {
               <FactList rows={[...storeRecord, { label: 'Still live today', value: String(counts.live) }]} />
             </Slab>
 
-            <Slab title="Availability" aside="September 2026" className="bg-butter" headClass="bg-butter">
+            <Slab title="Availability" aside="December 2026" className="bg-butter" headClass="bg-butter">
               <FactList
                 rows={[
                   { label: 'Open seats', value: String(availability.seats) },

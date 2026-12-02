@@ -41,7 +41,7 @@ const App = () => {
     if (view === 'dashboard') {
       document.title = 'Build Index & Telemetry Dashboard — Leonard Egbaaibon';
     } else {
-      document.title = 'Leonard Egbaaibon — Lead Mobile & Frontend Engineer | React Native, Kotlin, TypeScript';
+      document.title = 'Leonard Egbaaibon — Senior Frontend & Mobile Engineer | React, React Native, TypeScript';
     }
 
     if (!window.location.hash.includes('#/')) return;
